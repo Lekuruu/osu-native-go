@@ -12,15 +12,16 @@ type OsuDifficultyAttributes struct {
 	SpeedDifficulty              float64
 	SpeedNoteCount               float64
 	FlashlightDifficulty         float64
+	ReadingDifficulty            float64
 	SliderFactor                 float64
 	AimTopWeightedSliderFactor   float64
 	SpeedTopWeightedSliderFactor float64
 	AimDifficultStrainCount      float64
 	SpeedDifficultStrainCount    float64
+	ReadingDifficultNoteCount    float64
 	NestedScorePerObject         float64
 	LegacyScoreBaseMultiplier    float64
 	MaximumLegacyComboScore      float64
-	DrainRate                    float64
 	HitCircleCount               int32
 	SliderCount                  int32
 	SpinnerCount                 int32
@@ -56,6 +57,7 @@ type OsuPerformanceAttributes struct {
 	Speed                        float64
 	Accuracy                     float64
 	Flashlight                   float64
+	Reading                      float64
 	EffectiveMissCount           float64
 	SpeedDeviation               *float64
 	ComboBasedEstimatedMissCount float64

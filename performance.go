@@ -83,15 +83,16 @@ func (c *OsuPerformanceCalculator) Calculate(
 	nd.speedDifficulty = C.double(da.SpeedDifficulty)
 	nd.speedNoteCount = C.double(da.SpeedNoteCount)
 	nd.flashlightDifficulty = C.double(da.FlashlightDifficulty)
+	nd.readingDifficulty = C.double(da.ReadingDifficulty)
 	nd.sliderFactor = C.double(da.SliderFactor)
 	nd.aimTopWeightedSliderFactor = C.double(da.AimTopWeightedSliderFactor)
 	nd.speedTopWeightedSliderFactor = C.double(da.SpeedTopWeightedSliderFactor)
 	nd.aimDifficultStrainCount = C.double(da.AimDifficultStrainCount)
 	nd.speedDifficultStrainCount = C.double(da.SpeedDifficultStrainCount)
+	nd.readingDifficultNoteCount = C.double(da.ReadingDifficultNoteCount)
 	nd.nestedScorePerObject = C.double(da.NestedScorePerObject)
 	nd.legacyScoreBaseMultiplier = C.double(da.LegacyScoreBaseMultiplier)
 	nd.maximumLegacyComboScore = C.double(da.MaximumLegacyComboScore)
-	nd.drainRate = C.double(da.DrainRate)
 	nd.hitCircleCount = C.int(da.HitCircleCount)
 	nd.sliderCount = C.int(da.SliderCount)
 	nd.spinnerCount = C.int(da.SpinnerCount)
@@ -108,6 +109,7 @@ func (c *OsuPerformanceCalculator) Calculate(
 		Speed:                        float64(np.speed),
 		Accuracy:                     float64(np.accuracy),
 		Flashlight:                   float64(np.flashlight),
+		Reading:                      float64(np.reading),
 		EffectiveMissCount:           float64(np.effectiveMissCount),
 		SpeedDeviation:               readNullableDouble(unsafe.Pointer(&np.speedDeviation)),
 		ComboBasedEstimatedMissCount: float64(np.comboBasedEstimatedMissCount),

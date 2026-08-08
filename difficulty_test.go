@@ -6,8 +6,6 @@ import (
 )
 
 func TestOsuDifficulty(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(0)
 	if err != nil {
 		t.Fatal(err)
@@ -45,14 +43,12 @@ func TestOsuDifficulty(t *testing.T) {
 	}
 	d := da.(*OsuDifficultyAttributes)
 
-	if math.Abs(d.StarRating-7.60) > 1e-6 {
-		t.Errorf("expected star rating ~7.60, got %f", d.StarRating)
+	if math.Abs(d.StarRating-7.416097891594974) > 1e-6 {
+		t.Errorf("expected star rating 7.416097891594974, got %.15f", d.StarRating)
 	}
 }
 
 func TestTaikoDifficulty(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(1)
 	if err != nil {
 		t.Fatal(err)
@@ -90,14 +86,12 @@ func TestTaikoDifficulty(t *testing.T) {
 	}
 	d := da.(*TaikoDifficultyAttributes)
 
-	if math.Abs(d.StarRating-5.0) > 1e-6 {
-		t.Errorf("expected star rating ~5.0, got %f", d.StarRating)
+	if math.Abs(d.StarRating-5.776751574977793) > 1e-6 {
+		t.Errorf("expected star rating 5.776751574977793, got %.15f", d.StarRating)
 	}
 }
 
 func TestCatchDifficulty(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(2)
 	if err != nil {
 		t.Fatal(err)
@@ -128,14 +122,12 @@ func TestCatchDifficulty(t *testing.T) {
 	}
 	d := da.(*CatchDifficultyAttributes)
 
-	if math.Abs(d.StarRating-3.0) > 1e-6 {
-		t.Errorf("expected star rating ~3.0, got %f", d.StarRating)
+	if math.Abs(d.StarRating-7.919885068520697) > 1e-6 {
+		t.Errorf("expected star rating 7.919885068520697, got %.15f", d.StarRating)
 	}
 }
 
 func TestManiaDifficulty(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(3)
 	if err != nil {
 		t.Fatal(err)
@@ -166,7 +158,7 @@ func TestManiaDifficulty(t *testing.T) {
 	}
 	d := da.(*ManiaDifficultyAttributes)
 
-	if math.Abs(d.StarRating-4.0) > 1e-6 {
-		t.Errorf("expected star rating ~4.0, got %f", d.StarRating)
+	if math.Abs(d.StarRating-11.627630733008322) > 1e-6 {
+		t.Errorf("expected star rating 11.627630733008322, got %.15f", d.StarRating)
 	}
 }

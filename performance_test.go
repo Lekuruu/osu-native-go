@@ -6,8 +6,6 @@ import (
 )
 
 func TestOsuPerformance(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(0)
 	if err != nil {
 		t.Fatal(err)
@@ -65,14 +63,12 @@ func TestOsuPerformance(t *testing.T) {
 	}
 	p := pa.(*OsuPerformanceAttributes)
 
-	if math.Abs(p.Total-200.0) > 1e-6 {
-		t.Errorf("expected total pp ~200.0, got %f", p.Total)
+	if math.Abs(p.Total-361.598483083035092) > 1e-6 {
+		t.Errorf("expected total pp 361.598483083035092, got %.15f", p.Total)
 	}
 }
 
 func TestTaikoPerformance(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(1)
 	if err != nil {
 		t.Fatal(err)
@@ -128,14 +124,12 @@ func TestTaikoPerformance(t *testing.T) {
 	}
 	p := pa.(*TaikoPerformanceAttributes)
 
-	if p.Total <= 0 {
-		t.Errorf("expected positive total pp, got %f", p.Total)
+	if math.Abs(p.Total-427.121067716024470) > 1e-6 {
+		t.Errorf("expected total pp 427.121067716024470, got %.15f", p.Total)
 	}
 }
 
 func TestCatchPerformance(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(2)
 	if err != nil {
 		t.Fatal(err)
@@ -184,14 +178,12 @@ func TestCatchPerformance(t *testing.T) {
 	}
 	p := pa.(*CatchPerformanceAttributes)
 
-	if p.Total <= 0 {
-		t.Errorf("expected positive total pp, got %f", p.Total)
+	if math.Abs(p.Total-445.305593456581846) > 1e-6 {
+		t.Errorf("expected total pp 445.305593456581846, got %.15f", p.Total)
 	}
 }
 
 func TestManiaPerformance(t *testing.T) {
-	t.Skip("requires osu-native native library")
-
 	ruleset, err := NewRulesetFromID(3)
 	if err != nil {
 		t.Fatal(err)
@@ -245,7 +237,7 @@ func TestManiaPerformance(t *testing.T) {
 	}
 	p := pa.(*ManiaPerformanceAttributes)
 
-	if p.Total <= 0 {
-		t.Errorf("expected positive total pp, got %f", p.Total)
+	if math.Abs(p.Total-1665.657635022960903) > 1e-6 {
+		t.Errorf("expected total pp 1665.657635022960903, got %.15f", p.Total)
 	}
 }
