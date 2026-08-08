@@ -2,7 +2,7 @@
 // -- https://github.com/minisbett/cabinet
 //
 // Assembly: /home/runner/work/osu-native-go/osu-native-go/osu-native/osu.Native/bin/Release/net10.0/linux-x64/osu.Native.dll
-//     Date: 2026-08-08 16:57:21 +00:00
+//     Date: 2026-08-08 17:33:05 +00:00
 
 #include <stdint.h>
 #include <stdbool.h>
