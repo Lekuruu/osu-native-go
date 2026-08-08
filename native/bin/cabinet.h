@@ -2,7 +2,7 @@
 // -- https://github.com/minisbett/cabinet
 //
 // Assembly: /home/runner/work/osu-native-go/osu-native-go/osu-native/osu.Native/bin/Release/net10.0/linux-x64/osu.Native.dll
-//     Date: 2026-07-12 16:23:06 +00:00
+//     Date: 2026-08-08 16:57:21 +00:00
 
 #include <stdint.h>
 #include <stdbool.h>
@@ -113,6 +113,7 @@ typedef struct NativeOsuPerformanceAttributes
     double speed;
     double accuracy;
     double flashlight;
+    double reading;
     double effectiveMissCount;
     Cabinet__Nullable_double speedDeviation;
     double comboBasedEstimatedMissCount;
@@ -170,15 +171,16 @@ typedef struct NativeOsuDifficultyAttributes
     double speedDifficulty;
     double speedNoteCount;
     double flashlightDifficulty;
+    double readingDifficulty;
     double sliderFactor;
     double aimTopWeightedSliderFactor;
     double speedTopWeightedSliderFactor;
     double aimDifficultStrainCount;
     double speedDifficultStrainCount;
+    double readingDifficultNoteCount;
     double nestedScorePerObject;
     double legacyScoreBaseMultiplier;
     double maximumLegacyComboScore;
-    double drainRate;
     int32_t hitCircleCount;
     int32_t sliderCount;
     int32_t spinnerCount;
