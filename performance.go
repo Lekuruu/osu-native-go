@@ -229,6 +229,9 @@ func (c *CatchPerformanceCalculator) Calculate(
 	ns.modsHandle = mods.handle
 	ns.maxCombo = C.int(score.MaxCombo)
 	ns.accuracy = C.double(score.Accuracy)
+	ns.countMiss = C.int(score.CountMiss)
+	ns.countMeh = C.int(score.CountMeh)
+	ns.countOk = C.int(score.CountOk)
 	ns.countGreat = C.int(score.CountGreat)
 	ns.countSmallTickMiss = C.int(score.CountSmallTickMiss)
 	ns.countSmallTickHit = C.int(score.CountSmallTickHit)
